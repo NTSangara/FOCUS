@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000000">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Focus">
+  <title>Focus</title>
+  <link rel="icon" href="images/logo.png">
+  <link rel="apple-touch-icon" href="images/logo.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+  <link rel="stylesheet" href="style.css">
+  <script src="code.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-bar">
+      <span class="header-title">FOCUS</span>
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="headerMenu"
+        aria-label="Open menu"
+      >
+        <span class="hamburger" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <div
+    id="headerMenu"
+    class="header-dropdown"
+    role="menu"
+    aria-label="Quick menu"
+    aria-hidden="true"
+    inert
+  >
+    <button type="button" class="dropdown-item" role="menuitem" data-go-tab="pageOne">Focus</button>
+    <button type="button" class="dropdown-item" role="menuitem" data-go-tab="pageLinks">Links</button>
+    <button type="button" class="dropdown-item" role="menuitem" data-go-tab="pageTwo">Photos</button>
+    <button type="button" class="dropdown-item" role="menuitem" data-go-tab="pageTimeline">Timeline</button>
+    <div class="dropdown-divider" role="separator"></div>
+    <button type="button" class="dropdown-item" role="menuitem" data-menu-action="scroll-top">Back to top</button>
+  </div>
+  
+  <main class="pages-viewport">
+    <section
+      id="pageOne"
+      class="page-section activePage"
+      role="tabpanel"
+      aria-labelledby="tab-pageOne"
+    >
+      <div class="bo bo-center">
+        <h1 style="font-size: clamp(2.4rem, 9vh, 6rem);">Why am I doing this?</h1>
+      </div>
+
+      <div class="bo bo-start">
+        <h2><b>1.</b> I want abs.</h2>
+        <p>Having a strong core is important for overall health and fitness. I want to feel strong and confident in my body.</p>
+        <button type="button" class="btn-1" data-action="next-section">
+          <span>Next</span>
+        </button>
+      </div>
+
+      <div class="bo bo-start">
+        <h2><b>2.</b> I want to be more attractive.</h2>
+        <p>Being fit and healthy is a big part of being attractive. I want to feel confident in my own skin.</p>
+        <button type="button" class="btn-1" data-action="next-section">
+          <span>Next</span>
+        </button>
+      </div>
+
+      <div class="bo bo-start">
+        <h2><b>3.</b> I want to be more confident.</h2>
+        <p>Being fit and healthy is a big part of being confident. I want to feel good about myself and my abilities.</p>
+        <button type="button" class="btn-1" data-action="next-section">
+          <span>Next</span>
+        </button>
+      </div>
+    </section>
+
+    <section
+      id="pageLinks"
+      class="page-section"
+      role="tabpanel"
+      aria-labelledby="tab-pageLinks"
+      aria-hidden="true"
+      inert
+    >
+      <div class="bo bo-start">
+        <h1>Links</h1>
+        <h2>Daily anchors &amp; quick tools.</h2>
+        <p>Keep the resources that pull you forward one tap away.</p>
+        <div class="links-list">
+          <button type="button" class="btn-1" data-action="switch-tab" data-go-tab="pageOne">
+            <span>My Reasons</span>
+          </button>
+          <button type="button" class="btn-1" data-action="switch-tab" data-go-tab="pageTwo">
+            <span>Photos</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="pageTwo"
+      class="page-section"
+      role="tabpanel"
+      aria-labelledby="tab-pageTwo"
+      aria-hidden="true"
+      inert
+    >
+      <div class="bo">
+        <h1>Page Two</h1>
+        <h2>Put whatever you want here.</h2>
+        <button type="button" class="btn-1" data-action="switch-tab" data-go-tab="pageOne">
+          <span>Action</span>
+        </button>
+        <p>You can add another gallery, text, or anything else. The right tab button takes you back to the main reasons.</p>
+      </div>
+
+      
+
+      <div class="bo bo-gallery">
+        <h1>Some photos...</h1>
+        <ul class="photos" aria-label="Inspiration photo gallery">
+          <li><img src="https://lh3.googleusercontent.com/pw/ADCreHdZaFb17UCweb1DojixckvqAaOP2eYSmSFH0ZOTgbL-1GbcTVJPCvfxhT6vgXSOkp6IPR7-xckcBYdTwNFN0-l5V9-ICwMHarFFnA3439RbEK6RyJXCgVHJo4TSIFze8uSs80r2c-o2yttcAvvXCWs07w=w1222-h1630-s-no?authuser=0" alt="Gallery photo 2" loading="lazy"></li>
+          <li><img src="https://lh3.googleusercontent.com/pw/ADCreHdTbS4c5UDE28HeycaIrmKXO0rXMfBwG8JQr8KFz3tDCPZmmOz1hB9rga5GK1FnnpWq_01AWPp3H3Vw4aOZBiIujP6X5pC5cQsdJ7Tg5pXb8XgpJflE0yoszdi5FGDS0pXPDYaKq-3Ee0VYkDSUmjR2SA=w2174-h1630-s-no?authuser=0" alt="Gallery photo 3" loading="lazy"></li>
+          <li><img src="https://lh3.googleusercontent.com/pw/ADCreHdeQP3P_TpGfxCLbHxut_-T0tOtsvy8KWNQ9absicFFpLU0Jdamcux8ocJuN010sJbj9t8b3R1W51ZEbWY-1kBhtrxzaBnoNH0iig3irpEFTnoLZcrtuKef-YBTU6CTnpAL26yqxNvt_jqjH8eFbXp0g=w1222-h1630-s-no?authuser=0" alt="Gallery photo 4" loading="lazy"></li>
+          <li><img src="https://lh3.googleusercontent.com/pw/ADCreHfTj5ocw_vNyyQ0Q-rrZO-rSwfyN2gA5x-mSn0kS1ixmw6Q6X78WMF_hXJB5N5QXA2y8Lgsn0qzQWdxmHQ-8iZMBsLCNuoFnATR91i8cUHo2-mozB1joYkDUN_GvIiR8Uht-JK4CJufevOzFgbDle4ymQ=w2174-h1630-s-no?authuser=0" alt="Gallery photo 5" loading="lazy"></li>
+          <li><img src="https://lh3.googleusercontent.com/pw/ADCreHfBcR1naH4_06cZRh613YufXTSDxU96k7hDifxmxkFt_9v8Vz_1-1gyK0SIMn4ZEJl1R1LBPD0ivlAaJRJDIfco3fo0QN9xV32H-WLdQSCV26ohyzbPgRD40QaaR55yE3IBjAmHuXadq7cxRfhEbinEfg=w2322-h562-s-no?authuser=0" alt="Gallery photo 6" loading="lazy"></li>
+          <li><img src="https://lh3.googleusercontent.com/pw/ADCreHeEWxUkfle9OhE-E2nP3uG0lwDUqUiEc7f3ApCMmvNN2l5J-EBjw4zAlnXGe7SO-n-NFKNyiqjmcuujdOShZE5r0BtSWvGC3wRcV4EL9CuCekLury8tLt2mfJkD-F5Ov-yu-N1Qss8fNigxUlrcAFYn3Q=w2174-h1630-s-no?authuser=0" alt="Gallery photo 7" loading="lazy"></li>
+          <li><img src="https://lh3.googleusercontent.com/pw/ADCreHecWf4cctdXgo9TnMNZ9n8GDZQGQuSuc8ZP-UpDQRW9KaNua9cRN3O5RJJj1vhEN-cpCGdbEnc-LElBJXwqEXKebwk7JM1C-8ncp8ztJYZakTZQN7fZUEy9sm8IwTseMsoj_21B6MVITJaKiBGA-lYeIA=w2174-h1630-s-no?authuser=0" alt="Gallery photo 8" loading="lazy"></li>
+          <li><img src="https://lh3.googleusercontent.com/pw/ADCreHek7qBgwuVxvBcHK57QLNxBpp9EEeOaAfXVLAKcS385BS2sFgJfZTuozFzAXEOn-c5IcaE9s89fmcXYYEk2-RWY-2DeWEgNvT8cwcFHf6fSg1tTUy6fLSY1XWtAA9WhuIyZodgjVKaOP2HBLX17d7Vu9A=w2174-h1630-s-no?authuser=0" alt="Gallery photo 9" loading="lazy"></li>
+          <li><img src="https://lh3.googleusercontent.com/pw/ADCreHdz-KcRJtRTEz2pnKaE9RMhd37mEREPKBqtiI0w1q8yPDNzjIpCW-3Q41-09psxvBEkPMdZXcxqfL6VHy1jNkywQIzH3S9u9VXbJqSFmOaCgZNCjuAwtkDI_aYgdsn9luekMN7A2TTYUi6aEErmQfMsjg=w2174-h1630-s-no?authuser=0" alt="Gallery photo 10" loading="lazy"></li>
+          <li><img src="https://lh3.googleusercontent.com/pw/ADCreHdExxxsSde7Q-f4LD0xqx9_wFkSAfJxgwoFDM043UD_GyEzA4xfKsKO8NO1QWsQUtc5yzRB772fa5RI5eciOgEF4_VQ8jLCWrusN3rMH0edcNvPbNUAsBGfrwhKkU5-gQFQ68dMNHaBaO5FqEuGV2it4A=w2322-h1306-s-no?authuser=0" alt="Gallery photo 11" loading="lazy"></li>
+          <li><img src="https://lh3.googleusercontent.com/pw/ADCreHckuepPmhzYKzYj5c09bNvZpofcKMTcWmY07Gm-WX3VdrY7qPeHNmrBS2jtbTmbVUJi-np-I9tgp0TQEWmwhAmqARdvKaMMOU2wcgBX074gV9hnOM48P6LU6Pkbcu78iMdQ_p_NAz2Z1Cu3fHK36PQpkg=w1222-h1630-s-no?authuser=0" alt="Gallery photo 12" loading="lazy"></li>
+          <li><img src="https://lh3.googleusercontent.com/pw/ADCreHeiYirNs6JCEmpTPSt9B7Do0v0cDlFa1rUTlO1hUAAcH19tzzKn1bFaMV9nnEvBmzHJUEbO6OlnKMYCvcNQaT-WQ9FKfedOLbLIZObvUQEM_yACZYRB2Tww08C7PTq2KsrIT6MGEwwl9omjjhTKm4DI6A=w1222-h1630-s-no?authuser=0" alt="Gallery photo 13" loading="lazy"></li>
+          <li><img src="https://lh3.googleusercontent.com/pw/ADCreHfpOdKh0HPNCip0Sa-wExhlFKKFaTMM_Am5lkRqR8XyhBR82dmVjS0F2BLpjoERB3RI733Ml9lmry-iuOMlL6cx75s9oyLqqwR2B9TSm7V1gY1u65lMfci_1lsMNR63O9Lan96Vdm_m53SwmwRYYC0a8g=w1222-h1630-s-no?authuser=0" alt="Gallery photo 14" loading="lazy"></li>
+        </ul>
+      </div>
+    </section>
+
+    <section
+      id="pageTimeline"
+      class="page-section page-timeline"
+      role="tabpanel"
+      aria-labelledby="tab-pageTimeline"
+      aria-hidden="true"
+      inert
+    >
+      <div class="timeline-header">
+        <h1>Timeline</h1>
+        <p>15 spaces for milestones, progress, and visual notes.</p>
+      </div>
+
+      <ol class="timeline" aria-label="15-step vertical timeline">
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <article class="timeline-card">
+            <div class="timeline-media">
+              <img class="timeline-img" src="over_phone.JPG" alt="Milestone 01" loading="lazy">
+              <div class="timeline-placeholder" aria-hidden="true">
+                <span class="placeholder-num">01</span>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <span class="timeline-date">Space 01</span>
+              <h3 class="timeline-title">Untitled milestone</h3>
+              <p class="timeline-details">Add notes, progress, or why this moment matters.</p>
+            </div>
+          </article>
+        </li>
+
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <article class="timeline-card">
+            <div class="timeline-media">
+              <img class="timeline-img" src="" alt="Milestone 02" loading="lazy">
+              <div class="timeline-placeholder" aria-hidden="true">
+                <span class="placeholder-num">02</span>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <span class="timeline-date">Space 02</span>
+              <h3 class="timeline-title">Untitled milestone</h3>
+              <p class="timeline-details">Add notes, progress, or why this moment matters.</p>
+            </div>
+          </article>
+        </li>
+
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <article class="timeline-card">
+            <div class="timeline-media">
+              <img class="timeline-img" src="" alt="Milestone 03" loading="lazy">
+              <div class="timeline-placeholder" aria-hidden="true">
+                <span class="placeholder-num">03</span>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <span class="timeline-date">Space 03</span>
+              <h3 class="timeline-title">Untitled milestone</h3>
+              <p class="timeline-details">Add notes, progress, or why this moment matters.</p>
+            </div>
+          </article>
+        </li>
+
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <article class="timeline-card">
+            <div class="timeline-media">
+              <img class="timeline-img" src="" alt="Milestone 04" loading="lazy">
+              <div class="timeline-placeholder" aria-hidden="true">
+                <span class="placeholder-num">04</span>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <span class="timeline-date">Space 04</span>
+              <h3 class="timeline-title">Untitled milestone</h3>
+              <p class="timeline-details">Add notes, progress, or why this moment matters.</p>
+            </div>
+          </article>
+        </li>
+
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <article class="timeline-card">
+            <div class="timeline-media">
+              <img class="timeline-img" src="" alt="Milestone 05" loading="lazy">
+              <div class="timeline-placeholder" aria-hidden="true">
+                <span class="placeholder-num">05</span>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <span class="timeline-date">Space 05</span>
+              <h3 class="timeline-title">Untitled milestone</h3>
+              <p class="timeline-details">Add notes, progress, or why this moment matters.</p>
+            </div>
+          </article>
+        </li>
+
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <article class="timeline-card">
+            <div class="timeline-media">
+              <img class="timeline-img" src="" alt="Milestone 06" loading="lazy">
+              <div class="timeline-placeholder" aria-hidden="true">
+                <span class="placeholder-num">06</span>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <span class="timeline-date">Space 06</span>
+              <h3 class="timeline-title">Untitled milestone</h3>
+              <p class="timeline-details">Add notes, progress, or why this moment matters.</p>
+            </div>
+          </article>
+        </li>
+
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <article class="timeline-card">
+            <div class="timeline-media">
+              <img class="timeline-img" src="" alt="Milestone 07" loading="lazy">
+              <div class="timeline-placeholder" aria-hidden="true">
+                <span class="placeholder-num">07</span>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <span class="timeline-date">Space 07</span>
+              <h3 class="timeline-title">Untitled milestone</h3>
+              <p class="timeline-details">Add notes, progress, or why this moment matters.</p>
+            </div>
+          </article>
+        </li>
+
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <article class="timeline-card">
+            <div class="timeline-media">
+              <img class="timeline-img" src="" alt="Milestone 08" loading="lazy">
+              <div class="timeline-placeholder" aria-hidden="true">
+                <span class="placeholder-num">08</span>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <span class="timeline-date">Space 08</span>
+              <h3 class="timeline-title">Untitled milestone</h3>
+              <p class="timeline-details">Add notes, progress, or why this moment matters.</p>
+            </div>
+          </article>
+        </li>
+
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <article class="timeline-card">
+            <div class="timeline-media">
+              <img class="timeline-img" src="" alt="Milestone 09" loading="lazy">
+              <div class="timeline-placeholder" aria-hidden="true">
+                <span class="placeholder-num">09</span>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <span class="timeline-date">Space 09</span>
+              <h3 class="timeline-title">Untitled milestone</h3>
+              <p class="timeline-details">Add notes, progress, or why this moment matters.</p>
+            </div>
+          </article>
+        </li>
+
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <article class="timeline-card">
+            <div class="timeline-media">
+              <img class="timeline-img" src="" alt="Milestone 10" loading="lazy">
+              <div class="timeline-placeholder" aria-hidden="true">
+                <span class="placeholder-num">10</span>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <span class="timeline-date">Space 10</span>
+              <h3 class="timeline-title">Untitled milestone</h3>
+              <p class="timeline-details">Add notes, progress, or why this moment matters.</p>
+            </div>
+          </article>
+        </li>
+
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <article class="timeline-card">
+            <div class="timeline-media">
+              <img class="timeline-img" src="" alt="Milestone 11" loading="lazy">
+              <div class="timeline-placeholder" aria-hidden="true">
+                <span class="placeholder-num">11</span>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <span class="timeline-date">Space 11</span>
+              <h3 class="timeline-title">Untitled milestone</h3>
+              <p class="timeline-details">Add notes, progress, or why this moment matters.</p>
+            </div>
+          </article>
+        </li>
+
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <article class="timeline-card">
+            <div class="timeline-media">
+              <img class="timeline-img" src="" alt="Milestone 12" loading="lazy">
+              <div class="timeline-placeholder" aria-hidden="true">
+                <span class="placeholder-num">12</span>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <span class="timeline-date">Space 12</span>
+              <h3 class="timeline-title">Untitled milestone</h3>
+              <p class="timeline-details">Add notes, progress, or why this moment matters.</p>
+            </div>
+          </article>
+        </li>
+
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <article class="timeline-card">
+            <div class="timeline-media">
+              <img class="timeline-img" src="" alt="Milestone 13" loading="lazy">
+              <div class="timeline-placeholder" aria-hidden="true">
+                <span class="placeholder-num">13</span>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <span class="timeline-date">Space 13</span>
+              <h3 class="timeline-title">Untitled milestone</h3>
+              <p class="timeline-details">Add notes, progress, or why this moment matters.</p>
+            </div>
+          </article>
+        </li>
+
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <article class="timeline-card">
+            <div class="timeline-media">
+              <img class="timeline-img" src="" alt="Milestone 14" loading="lazy">
+              <div class="timeline-placeholder" aria-hidden="true">
+                <span class="placeholder-num">14</span>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <span class="timeline-date">Space 14</span>
+              <h3 class="timeline-title">Untitled milestone</h3>
+              <p class="timeline-details">Add notes, progress, or why this moment matters.</p>
+            </div>
+          </article>
+        </li>
+
+        <li class="timeline-item">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <article class="timeline-card">
+            <div class="timeline-media">
+              <img class="timeline-img" src="" alt="Milestone 15" loading="lazy">
+              <div class="timeline-placeholder" aria-hidden="true">
+                <span class="placeholder-num">15</span>
+              </div>
+            </div>
+            <div class="timeline-body">
+              <span class="timeline-date">Space 15</span>
+              <h3 class="timeline-title">Untitled milestone</h3>
+              <p class="timeline-details">Add notes, progress, or why this moment matters.</p>
+            </div>
+          </article>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <div id="photoOverlay" class="photo-overlay hidden" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <button type="button" class="close-btn" aria-label="Close photo preview">&times;</button>
+    <img id="overlayImage" alt="Expanded gallery photo">
+  </div>
+
+  <nav class="tabs" role="tablist" aria-label="Primary navigation">
+    <span class="nav-indicator" aria-hidden="true"></span>
+
+    <button
+      id="tab-pageTwo"
+      type="button"
+      class="tab-btn"
+      role="tab"
+      data-target="pageTwo"
+      aria-controls="pageTwo"
+      aria-selected="false"
+      aria-label="Photos"
+    >
+      Photos
+    </button>
+
+    <button
+      id="tab-pageLinks"
+      type="button"
+      class="tab-btn"
+      role="tab"
+      data-target="pageLinks"
+      aria-controls="pageLinks"
+      aria-selected="false"
+      aria-label="Links"
+    >
+      <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+        <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+      </svg>
+    </button>
+
+    <button
+      id="tab-pageTimeline"
+      type="button"
+      class="tab-btn"
+      role="tab"
+      data-target="pageTimeline"
+      aria-controls="pageTimeline"
+      aria-selected="false"
+      aria-label="Timeline"
+    >
+      Timeline
+    </button>
+
+    <button
+      id="tab-pageOne"
+      type="button"
+      class="tab-btn activeTab"
+      role="tab"
+      data-target="pageOne"
+      aria-controls="pageOne"
+      aria-selected="true"
+      aria-label="Focus reasons"
+    >
+      Why?
+    </button>
+  </nav>
+</body>
+</html>
